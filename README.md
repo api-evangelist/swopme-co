@@ -1,4 +1,4 @@
-# swopme-co
+# Swop
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-swopme-co is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://swopme.co/
+Swop provides a platform where users can own their digital identity and manage money, enabling peer-to-peer transactions, business payments, and AI agent interactions. The service emphasizes personal control over identity and finances, offering tools for secure wallet management, identity verification, and seamless money movement across social and commercial contexts.
+
+**Areas:** FinTech · Identity · Payments · AI · Wallet
+
+## Swop on APIs.io
+
+Everything profiled for Swop is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/swopme-co/](https://apis.io/providers/swopme-co/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Swop Control API](https://apis.io/apis/swopme-co/swopme-co-control-api/) — Organization, project, environment, and policy management
+- [Swop Oidc API](https://apis.io/apis/swopme-co/swopme-co-oidc-api/) — OIDC discovery, auth code flow, JWKS, and Sign in with Swop
+- [Swop Runtime Accounts API](https://apis.io/apis/swopme-co/swopme-co-runtime-accounts-api/) — Managed accounts, linked wallets, and custody flows
+- [Swop Runtime Auth API](https://apis.io/apis/swopme-co/swopme-co-runtime-auth-api/) — Email login, external wallet login, session discovery, and MFA
+- [Swop Runtime Intents API](https://apis.io/apis/swopme-co/swopme-co-runtime-intents-api/) — Signing and transaction intents
+- [Swop Runtime Session Grants API](https://apis.io/apis/swopme-co/swopme-co-runtime-session-grants-api/) — Delegated session keys for agents and backend workers
+- [Swop Runtime Sponsorship API](https://apis.io/apis/swopme-co/swopme-co-runtime-sponsorship-api/) — The runtime-sponsorship API from Swop, for runtime-sponsorship.
+- [Swop Server Users API](https://apis.io/apis/swopme-co/swopme-co-server-users-api/) — The server-users API from Swop, for server-users.
+- [Swop Server Wallets API](https://apis.io/apis/swopme-co/swopme-co-server-wallets-api/) — The server-wallets API from Swop, for server-wallets.
+- [Swop Server Webhooks API](https://apis.io/apis/swopme-co/swopme-co-server-webhooks-api/) — The server-webhooks API from Swop, for server-webhooks.
+- [Swop System API](https://apis.io/apis/swopme-co/swopme-co-system-api/) — Health, capabilities, and infrastructure status
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Swopme Co Webhooks](https://apis.io/asyncapis/swopme-co/swopme-co-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Swop Agentic Access](https://apis.io/agentic-access/swopme-co/swopme-co-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EnvironmentChainRpcConfig](https://apis.io/schemas/swopme-co/swopme-co-environment-chain-rpc-config/)
+- [EnvironmentPolicy](https://apis.io/schemas/swopme-co/swopme-co-environment-policy/)
+- [HealthResponse](https://apis.io/schemas/swopme-co/swopme-co-health-response/)
+- [OidcClientCreateRequest](https://apis.io/schemas/swopme-co/swopme-co-oidc-client-create-request/)
+- [OidcDiscoveryDocument](https://apis.io/schemas/swopme-co/swopme-co-oidc-discovery-document/)
+- [RuntimeConfigResponse](https://apis.io/schemas/swopme-co/swopme-co-runtime-config-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Swopme Co Context](https://apis.io/jsonld/swopme-co/swopme-co-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Swop API Rules](https://apis.io/rules/swopme-co/swopme-co-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Swop Authentication](https://apis.io/security/swopme-co/swopme-co-authentication/)
+- [Swop Domain Security](https://apis.io/security/swopme-co/swopme-co-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Swop Plans Pricing](https://apis.io/plans/swopme-co/swopme-co-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Swop Rate Limits](https://apis.io/rate-limits/swopme-co/swopme-co-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://swopme.co/)
+- [Documentation](https://docs.swopme.co/)
+- [Getting started](https://docs.swopme.co/get-started/quickstart)
+- [API reference](https://docs.swopme.co/llms-full.txt)
+- [Blog](https://www.swopme.co/blog/)
+- [Terms of service](https://www.swopme.co/terms.html)
+- [Privacy policy](https://www.swopme.co/privacy.html)
+- [GitHub](https://github.com/Travisswop)
+
+## API Evangelist rating
+
+**Kin Score 52.9** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 66.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 29.0 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 32.3 |
+
+**Agent readiness 40.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 15.8** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/swopme-co/](https://apis.io/providers/swopme-co/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Swop: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/swopme-co/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
