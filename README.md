@@ -64,27 +64,18 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Swop provides a platform where users can own their digital identity and manage money, enabling peer-to-peer transactions, business payments, and AI agent interactions. The service emphasizes personal control over identity and finances, offering tools for secure wallet management, identity verification, and seamless money movement across social and commercial contexts.
+Swop is a decentralized social and payments platform that lets individuals, businesses, and AI agents own their identity, data, and earnings. Users claim a unique .swop.id, which serves as a personal page, wallet, and login across multiple blockchains. The network supports card and crypto payments, AI‑driven agents, and a token economy, enabling peer‑to‑peer transactions, marketplaces, and subscription services while keeping control in the hands of the user.
 
-**Areas:** FinTech · Identity · Payments · AI · Wallet
+**Areas:** Company · Decentralized · Identity · Payments · AI
 
 ## Swop on APIs.io
 
 Everything profiled for Swop is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/swopme-co/](https://apis.io/providers/swopme-co/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (2)
 
-- [Swop Control API](https://apis.io/apis/swopme-co/swopme-co-control-api/) — Organization, project, environment, and policy management
-- [Swop Oidc API](https://apis.io/apis/swopme-co/swopme-co-oidc-api/) — OIDC discovery, auth code flow, JWKS, and Sign in with Swop
-- [Swop Runtime Accounts API](https://apis.io/apis/swopme-co/swopme-co-runtime-accounts-api/) — Managed accounts, linked wallets, and custody flows
-- [Swop Runtime Auth API](https://apis.io/apis/swopme-co/swopme-co-runtime-auth-api/) — Email login, external wallet login, session discovery, and MFA
-- [Swop Runtime Intents API](https://apis.io/apis/swopme-co/swopme-co-runtime-intents-api/) — Signing and transaction intents
-- [Swop Runtime Session Grants API](https://apis.io/apis/swopme-co/swopme-co-runtime-session-grants-api/) — Delegated session keys for agents and backend workers
-- [Swop Runtime Sponsorship API](https://apis.io/apis/swopme-co/swopme-co-runtime-sponsorship-api/) — The runtime-sponsorship API from Swop, for runtime-sponsorship.
-- [Swop Server Users API](https://apis.io/apis/swopme-co/swopme-co-server-users-api/) — The server-users API from Swop, for server-users.
-- [Swop Server Wallets API](https://apis.io/apis/swopme-co/swopme-co-server-wallets-api/) — The server-wallets API from Swop, for server-wallets.
-- [Swop Server Webhooks API](https://apis.io/apis/swopme-co/swopme-co-server-webhooks-api/) — The server-webhooks API from Swop, for server-webhooks.
-- [Swop System API](https://apis.io/apis/swopme-co/swopme-co-system-api/) — Health, capabilities, and infrastructure status
+- [Swop API](https://apis.io/apis/swopme-co/swop-api/) — Swop API provides endpoints for decentralized identity, payments, and AI agent interactions.
+- [Swop API](https://apis.io/apis/swopme-co/swopme-co-api/) — Swop API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
@@ -96,22 +87,16 @@ Event-driven and webhook contracts.
 
 - [Swopme Co Webhooks](https://apis.io/asyncapis/swopme-co/swopme-co-webhooks/)
 
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [Swop Agentic Access](https://apis.io/agentic-access/swopme-co/swopme-co-agentic-access/)
-
 #### JSON Schema (6)
 
 The data models the API reads and writes.
 
-- [EnvironmentChainRpcConfig](https://apis.io/schemas/swopme-co/swopme-co-environment-chain-rpc-config/)
-- [EnvironmentPolicy](https://apis.io/schemas/swopme-co/swopme-co-environment-policy/)
-- [HealthResponse](https://apis.io/schemas/swopme-co/swopme-co-health-response/)
-- [OidcClientCreateRequest](https://apis.io/schemas/swopme-co/swopme-co-oidc-client-create-request/)
-- [OidcDiscoveryDocument](https://apis.io/schemas/swopme-co/swopme-co-oidc-discovery-document/)
-- [RuntimeConfigResponse](https://apis.io/schemas/swopme-co/swopme-co-runtime-config-response/)
+- [GetApiV5IdentityLookupResponse](https://apis.io/schemas/swopme-co/swopme-co-get-api-v5-identity-lookup-response/)
+- [GetApiV5MerchantLocationsIdTerminalsResponse](https://apis.io/schemas/swopme-co/swopme-co-get-api-v5-merchant-locations-id-terminals-response/)
+- [GetApiV5MerchantLocationsResponse](https://apis.io/schemas/swopme-co/swopme-co-get-api-v5-merchant-locations-response/)
+- [GetApiV5MerchantMeResponse](https://apis.io/schemas/swopme-co/swopme-co-get-api-v5-merchant-me-response/)
+- [GetLookupResponse](https://apis.io/schemas/swopme-co/swopme-co-get-lookup-response/)
+- [PostApiV5MerchantEmbedTokenResponse](https://apis.io/schemas/swopme-co/swopme-co-post-api-v5-merchant-embed-token-response/)
 
 #### JSON-LD (1)
 
@@ -151,7 +136,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://swopme.co/)
 - [Documentation](https://docs.swopme.co/)
 - [Getting started](https://docs.swopme.co/get-started/quickstart)
-- [API reference](https://docs.swopme.co/llms-full.txt)
+- [API reference](https://docs.swopme.co/api-reference)
+- [Support](https://support.swop.id)
 - [Blog](https://www.swopme.co/blog/)
 - [Terms of service](https://www.swopme.co/terms.html)
 - [Privacy policy](https://www.swopme.co/privacy.html)
@@ -159,48 +145,45 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.9** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 56.8** — strong · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 66.4 |
+| Discoverability | 57.1 |
+| Contract quality | 63.1 |
 | Contract governance | 79.1 |
-| Operational transparency | 29.0 |
-| Developer ergonomics | 49.3 |
-| Access clarity | 32.3 |
+| Operational transparency | 47.9 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 40.0 |
 
-**Agent readiness 40.8** — agent-ready (gated down from agent-native)
+**Agent readiness 30.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | verified |
-| Agent Skills | unknown |
+| Event Surface Described | unknown |
+| Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 15.8** — Payments
+**Regulatory alignment 20.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/swopme-co/](https://apis.io/providers/swopme-co/).
 
